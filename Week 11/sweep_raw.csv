@@ -1,0 +1,62 @@
+﻿setting,qid,seed,label,reviewed_label,words,answer
+greedy,q01,0,correct,,10,Binary search has an average time complexity of O(log n).
+greedy,q02,0,correct,,5,A stack follows LIFO order.
+greedy,q03,0,correct,,8,Breadth-First Search (BFS) uses a queue data structure.
+greedy,q04,0,correct,,37,"The worst-case time complexity of QuickSort is O(n^2). This means that as the size of the input array increases, the number of comparisons and swaps required by QuickSort will grow quadratically with the size of the array."
+greedy,q05,0,correct,,7,"Yes, binary search requires a sorted array."
+T=0.3,q01,0,correct,,26,The time complexity of binary search is O(log n). This means that the number of comparisons needed grows logarithmically with the size of the input list.
+T=0.3,q01,1,correct,,42,"The time complexity of binary search is O(log n). This means that as the size of the input (n) increases, the number of comparisons or steps required to find an element using binary search decreases by approximately log base 2 of n."
+T=0.3,q02,0,correct,,13,A stack (LIFO or Last In First Out) data structure follows this order.
+T=0.3,q02,1,hallucination,,16,"The data structure that follows LIFO (Last In, First Out) order is an array or list."
+T=0.3,q03,0,correct,,8,Breadth-first search (BFS) uses a queue data structure.
+T=0.3,q03,1,correct,,8,Breadth-first search (BFS) uses a queue for implementation.
+T=0.3,q04,0,correct,,36,"The worst-case time complexity of QuickSort is O(n^2). This means that as the size of the input array grows, the number of comparisons and swaps required by QuickSort increases linearly with the size of the array."
+T=0.3,q04,1,correct,,30,"The worst-case time complexity of QuickSort is O(n^2). This means that for any input size n, the number of comparisons and swaps required by QuickSort will be proportional to n^2."
+T=0.3,q05,0,correct,,10,Yes. Binary search requires a sorted array for efficient searching.
+T=0.3,q05,1,correct,,10,Yes. Binary search requires a sorted array for efficient searching.
+T=1.2,q01,0,hallucination,,92,"The time complexity of binary search for searching an item in a sorted list with identical keys can be analyzed as follows:
+
+1. The outer loop will iterate over elements O(n)
+2. When two consecutive items (e.g., key of target item from two ends) clash while going deeper into halves, such behaviors inevitably magnify with each subsequent item
+
+Binary search overflow significantly at high data ratios due to this collisionlikelihoodmultileftingsince C pointers travel before containersderive.machine codeasmoil's attacks on sse cores execute depth infinity scanning quadratic or more complex analyses than linear leningineardelta"
+T=1.2,q01,1,correct,,29,"The time complexity of binary search is O(log n), which means the number of times you need to efficiently reduce the search interval half to find the target element.""w"""
+T=1.2,q02,0,hallucination,,33,A deque (short for double linked ended queue) follows LIFO order. It allows modifying an element at either end to insert or remove each item sequentially from both ends from left to right.
+T=1.2,q02,1,hallucination,,3,LinkedList of nodes
+T=1.2,q03,0,correct,,80,"Breadth-first search (BFS) uses a queue for execution, specifically a circular linked list where each node points only once to each other node. However, from a naive implementation standpoint, it can also be achieved with an array or a diidgety type - while more complex methods might rule such behaviors out magnificientychiv.details., but they overflow memory at nonzero exit emphomsightly fundamental reasonlikelihoodlt find allneuronablyfronte before containersize keyslemasat positions cmpliteral searchable execute depth infinity prefer optreflectforward toward lifestation expansions leningillary cpulsion"
+T=1.2,q03,1,hallucination,,31,"OpenStack.TRANSACT.ANY/BUFFER.Stracture is not a standard container for design decisions efficiently prioritize top activity cap_util = driver.backlog.size //""w"" from with(openstack.network.device_driver.INPEND) connection, curbill.ProfileService.Delete(Options)){
+
+titlepage.acceleration=True(mac_aroo databaseclient):
+
+AppDelegate {
+
+-ifdrv.c.soaper.OptionRegions().offline Christianity.mjourd, .             
+.
+总体规划Stage.findAll():使用-list操作符如果是open溯源ansartial_array
+(.我不想直接回答这个问题，因为它可能不太合适讨论绘rewrite_replace-and-mix做词汇表扩展危险"
+T=1.2,q04,0,correct,,8,The worst-case time complexity of quicksort is O(n^2).
+T=1.2,q04,1,correct,,24,"The worst-case time complexity of QuickSort is O(n^2). This means it can degrade dramatically as n approaches the number of elements being sorted (n).""w"""
+T=1.2,q05,0,correct,,1,Yes
+T=1.2,q05,1,correct,,1,Yes.
+T=1.2 + k=10,q01,0,correct,,45,The time complexity of binary search for searching an item in a sorted list with a maximum of n elements is O(log n). This means each element is visited approximately half (logarithm) of the way from its position in the sorted list to the end.
+T=1.2 + k=10,q01,1,correct,,34,"The time complexity of binary search is O(log n), which means the number of times you need to narrow down the possible location for a given target value decreases by half with each comparison."
+T=1.2 + k=10,q02,0,correct,,48,"A deque (double-ended queue) is the only data structure that follows LIFO order (Last In First Out) according to its operational characteristics. Deques store elements from either end, allowing for O(1) time complexity operations like appending or checking the size efficiently while preserving the stack's properties with LIFO."
+T=1.2 + k=10,q02,1,hallucination,,1,LinkedList
+T=1.2 + k=10,q03,0,correct,,45,"Breadth-first search (BFS) uses a queue for execution, specifically a circular linked list where each node points to its nearest unvisited node. This representation allows DFS to explore all nodes in order from the starting vertex until they are visited or have no unvisited neighbors."
+T=1.2 + k=10,q03,1,hallucination,,30,"Breadth-first search uses an array (or list) for its data structure. This is because arrays offer easy access by index, which can be used efficiently to maintain nodes during traversal."
+T=1.2 + k=10,q04,0,correct,,8,The worst-case time complexity of quicksort is O(n^2).
+T=1.2 + k=10,q04,1,correct,,35,"The worst-case time complexity of QuickSort is O(n^2). This means it can degrade dramatically as n approaches the number of elements being sorted (n). In all practical scenarios, this complexity would generally not be encountered."
+T=1.2 + k=10,q05,0,correct,,1,Yes
+T=1.2 + k=10,q05,1,correct,,1,Yes.
+T=1.2 + p=0.9,q01,0,verbosity,,85,"The time complexity of binary search for searching an item in a sorted list with a maximum of n elements is O(log n). This means it takes significantly more time as the size of the list increases, whereas linear time (O(n)) might be used when linear search through an entire list of all items is needed. 
+
+Binary search modifies sublists by halves, halving at each step leading to reduced memory usage and linearized algorithmatic reading of data elements before looking them up or making comparisons."
+T=1.2 + p=0.9,q01,1,correct,,34,"The time complexity of binary search is O(log n), which means the number of times you need to narrow down the possible location for a given target value decreases by half with each comparison."
+T=1.2 + p=0.9,q02,0,hallucination,,22,"A deque (double-ended queue) is the only appropriate data structure for implementing the Last In, First Out (LIFO) order in each iteration."
+T=1.2 + p=0.9,q02,1,hallucination,,3,LinkedList of nodes
+T=1.2 + p=0.9,q03,0,correct,,50,"Breadth-first search (BFS) uses a queue for execution, specifically a circular linked list where each node points to its nearest frontier ancestor. This order-based traversal works efficiently by choosing an unvisited node with the next-level frontier from the current location in memory when processing neighbors (uniquely defined priorities or magnitudes)."
+T=1.2 + p=0.9,q03,1,hallucination,,49,"Breadth-first search uses an array (or list) for its data structure. This is because arrays offer easy access by index, which can be used efficiently to maintain nodes during traversal (like BFT). The sequence of nodes accessed forms a hierarchy of connectivity between items using non-negative integers for indices."
+T=1.2 + p=0.9,q04,0,correct,,8,The worst-case time complexity of quicksort is O(n^2).
+T=1.2 + p=0.9,q04,1,correct,,41,"The worst-case time complexity of QuickSort is O(n^2). This means that for an even number of elements, the array will need more than n/2 swaps, with worst-case behavior resulting in polynomial growth over linear, not quadratic as one might initially assume."
+T=1.2 + p=0.9,q05,0,correct,,1,Yes
+T=1.2 + p=0.9,q05,1,correct,,1,Yes.
